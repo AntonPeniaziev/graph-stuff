@@ -10,3 +10,7 @@
 .env.development.local
 .env.test.local
 .env.production.local
+
+# Node
+node_modules/
+dist/
